@@ -19,7 +19,7 @@
 
 ### Debug Project to Infer Schema
 
-* Go to directory **quetzal/com.ibm.research.quetzal.core/docker/postgresql**, if quetzal is not setup then refer to this Setting up Quetzal on local machine
+* Go to directory **quetzal/com.ibm.research.quetzal.core/docker/postgresql**.
 
 * Write a sparql query in a file and put it in it any directory or **quetzal/com.ibm.research.quetzal.core/docker/queries**. 
 
