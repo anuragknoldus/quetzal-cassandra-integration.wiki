@@ -34,5 +34,8 @@
 
 * Edit file **quetzal/com.ibm.research.quetzal.core/docker/dockerEnvt.sh** and **set export GG=true/false** (set to true if wants to run query on gridgain)
 
+* Update **scripts/run-dir.sh** script **_java_** as :- 
+> `java -Xdebug -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=7777 -Xmx2048M junit.textui.TestRunner com.ibm.rdf.store.sparql11.DirectoryDriver`
+
 * Now, Add checkpoints and Run script : **sudo bash run-dir.sh ${QUERY_DIR}** under postgresql package to start debugging through remote configuration.
 
